@@ -4,3 +4,4 @@ __pycache__/
 # StatsBomb data: the user agreement limits redistribution, so raw files and extracts stay out of git.
 data/
 tableau/*.csv
+statsbomb_notebooks.zip

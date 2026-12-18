@@ -2,6 +2,8 @@
 
 A medallion (bronze / silver / gold) pipeline in PySpark on Databricks, built on StatsBomb open event data for the 2022 World Cup (64 matches, about 235,000 events). Gold tables feed a Tableau Public dashboard.
 
+**Status:** all four notebooks run on Databricks Free Edition (serverless compute), and all 5 data quality checks pass.
+
 ```mermaid
 flowchart LR
     GH[StatsBomb open-data on GitHub] -->|01_bronze_ingest| VOL[(Unity Catalog volume: raw JSON)]
