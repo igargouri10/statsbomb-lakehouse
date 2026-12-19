@@ -14,6 +14,24 @@ flowchart LR
     G --> T[Tableau Public dashboard]
 ```
 
+## Screenshots
+
+Databricks Job: the four notebooks run as chained tasks on serverless compute.
+
+![Databricks job run graph](docs/databricks_job_run.jpg)
+
+Unity Catalog schema `workspace.statsbomb` with the bronze, silver and gold Delta tables.
+
+![Catalog tables](docs/databricks_catalog_tables.png)
+
+Top players by xG from `gold_player_tournament`.
+
+![Gold player table](docs/databricks_gold_top_xg.png)
+
+All data quality checks pass.
+
+![Quality checks](docs/databricks_quality_checks.png)
+
 ## What each notebook does
 
 | Notebook | Output |
