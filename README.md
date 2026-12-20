@@ -1,8 +1,8 @@
 # StatsBomb Lakehouse: FIFA World Cup 2022 on Databricks
 
-A medallion (bronze / silver / gold) pipeline in PySpark on Databricks, built on StatsBomb open event data for the 2022 World Cup (64 matches, about 235,000 events). Gold tables feed a Tableau Public dashboard.
+A medallion (bronze / silver / gold) pipeline in PySpark on Databricks, built on StatsBomb open event data for the 2022 World Cup (64 matches, about 235,000 events). Gold tables feed a [Tableau Public dashboard](https://public.tableau.com/app/profile/ismail.gargouri/viz/WorldCup2022ShotsandxGStatsBombLakehouse/WorldCup2022xG).
 
-**Status:** all four notebooks run on Databricks Free Edition (serverless compute), and all 5 data quality checks pass.
+**Status:** all four notebooks run on Databricks Free Edition (serverless compute), and all 5 data quality checks pass. The dashboard is live on [Tableau Public](https://public.tableau.com/app/profile/ismail.gargouri/viz/WorldCup2022ShotsandxGStatsBombLakehouse/WorldCup2022xG).
 
 ```mermaid
 flowchart LR
@@ -15,6 +15,10 @@ flowchart LR
 ```
 
 ## Screenshots
+
+Tableau Public dashboard ([open it](https://public.tableau.com/app/profile/ismail.gargouri/viz/WorldCup2022ShotsandxGStatsBombLakehouse/WorldCup2022xG)): shot map sized by xG, player goals minus xG (top 15) and team xG vs goals. Clicking a team filters the other two charts.
+
+![Tableau Public dashboard](docs/tableau_dashboard.jpg)
 
 Databricks Job: the four notebooks run as chained tasks on serverless compute.
 
